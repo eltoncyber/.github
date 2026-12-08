@@ -1,6 +1,6 @@
-# ELTON Cyber
+# ELTON
 
-ELTON Cyber finds and proves exploitable vulnerabilities in medical devices. We have been testing them since 2013, and our team has supported more than 1,000 FDA submissions.
+ELTON finds and proves exploitable vulnerabilities in medical devices. We have been testing them since 2013, and our team has supported more than 1,000 FDA submissions.
 
 Our security engineers lead every test, with AI speeding up the work. Each device release gets a digital twin built from its design files, SBOM and data flows, and every test case and finding maps onto it. We verify exploitability on the real device, then give manufacturers specific, code-level fixes. The ELTON platform keeps testing and vulnerability management in one place, including a living SBOM and VEX.
 
